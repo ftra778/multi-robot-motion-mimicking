@@ -1,0 +1,106 @@
+---
+ name: 'pepper'
+ joints:
+   - "LShoulderRoll"
+   - "LElbowRoll"
+   - "RShoulderRoll"
+   - "RElbowRoll"
+   - "HeadYaw"
+   - "HeadPitch"
+   - "LShoulderPitch"
+   - "RShoulderPitch"
+   - "LElbowYaw"
+   - "RElbowYaw"
+   - "HipRoll"
+   - "HipPitch"
+  #  - "KneePitch"
+   - "LWristYaw"
+   - "RWristYaw"
+   - "LHand"
+   - "RHand"
+ commonWeights: &id001
+   - 1
+   - 2
+   - 4
+ commonblf: &id002
+   k: 3
+   sigma_t: 1.0
+   sigma_g: 1.5
+ speed_factor: 0.8        # Change speed of motion (Higher value -> Faster movements, Lower value -> Slower movements)
+ motion_settings:         # Settings for motions: {'Name' : ['Body Area', 'WMA Weights', 'BLF Parameters']}
+   'beckon':               
+     'name': 'upper'
+     'wma': *id001
+     'blf': *id002
+   'big-wave':             
+     'name': 'arms'
+     'wma': *id001
+     'blf': *id002
+   'bow':
+     'name': 'hips'
+     'wma': *id001
+     'blf': *id002
+   'celebrate':
+     'name': 'arms'
+     'wma': *id001
+     'blf': *id002
+   'head-shake':
+     'name': 'head'
+     'wma': *id001
+     'blf': *id002
+   'high-five-give':
+     'name': 'arms'
+     'wma': *id001
+     'blf': *id002
+   'high-five-receive':
+     'name': 'arms'
+     'wma': *id001
+     'blf': *id002
+   'shrug':
+     'name': 'arms'
+     'wma': *id001
+     'blf': *id002
+   'wave':
+     'name': 'arms'
+     'wma': [0, 1, 2, 3, 4, 5, 6, 7]
+     'blf': *id002
+   'wave-rs_3d':
+     'name': 'arms'
+     'wma': [1, 2, 3, 4]
+     'blf': 
+       k: 3
+       sigma_t: 1.0
+       sigma_g: 2.0
+# joint_information:       # Joint information: {'name': [Max Speed, Lowest Angle Value, Highest Angle Value]}
+#   'LShoulderRoll':    [80.0, 0.0085, 1.56]
+#   'LElbowRoll':       [60.0, -1.56, -0.0085]
+#   'RShoulderRoll':    [80.0, -1.56, -0.0085]
+#   'RElbowRoll':       [60.0, 0.0085, 1.56]
+#   'HeadYaw':          [40.0, -2.06, 2.06]
+#   'HeadPitch':        [40.0, -0.704, 0.443]
+#   'LShoulderPitch':   [80.0, -2.083, 2.083]
+#   'RShoulderPitch':   [80.0, -2.083, 2.083]
+#   'LElbowYaw':        [60.0, -2.083, 2.083]
+#   'RElbowYaw':        [60.0, -2.083, 2.083]
+#   'HipRoll':          [40.0, -0.51, 0.51]
+#   'HipPitch':         [40.0, -1.03, 1.03]
+#   'KneePitch':        [40.0, -0.51, 0.51]
+#   'LWristYaw':        [200.0, -1.823, 1.823]
+ joint_information:       # Joint information: {'name': [Max Speed, Lowest Angle Value, Highest Angle Value]}
+   'LShoulderRoll':    [100.0, 0.0085, 1.56]
+   'LElbowRoll':       [100.0, -1.56, -0.0085]
+   'RShoulderRoll':    [100.0, -1.56, -0.0085]
+   'RElbowRoll':       [100.0, 0.0085, 1.56]
+   'HeadYaw':          [100.0, -2.06, 2.06]
+   'HeadPitch':        [100.0, -0.704, 0.443]
+   'LShoulderPitch':   [100.0, -2.083, 2.083]
+   'RShoulderPitch':   [100.0, -2.083, 2.083]
+   'LElbowYaw':        [100.0, -2.083, 2.083]
+   'RElbowYaw':        [100.0, -2.083, 2.083]
+   'HipRoll':          [100.0, -0.51, 0.51]
+   'HipPitch':         [100.0, -1.03, 1.03]
+   'KneePitch':        [100.0, -0.51, 0.51]
+   'LWristYaw':        [200.0, -1.823, 1.823]
+   'RWristYaw':        [200.0, -1.823, 1.823]
+   'LHand':            [200.0, 0.0, 1.0]
+   'RHand':            [200.0, 0.0, 1.0]
